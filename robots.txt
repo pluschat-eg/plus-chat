@@ -1,5 +1,4 @@
-# بلس شات — robots.txt
-# قبل النشر: استبدل https://pluschat-eg.github.io/plus-chat/ برابط الموقع الحقيقي
+# بلس شات — Plus Chat
 User-agent: *
 Allow: /
 
